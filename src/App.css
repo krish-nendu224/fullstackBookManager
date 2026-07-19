@@ -1,0 +1,88 @@
+/* Container for the BookManager
+.container {
+  width: 700px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Styling */
+/* form.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  background-color: #007bff;
+  transition: all 0.3s ease;
+} */
+
+/* button:hover {
+  background-color: #0056b3;
+}
+
+/* Book List Styling */
+/* .book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  background-color: #f8f9fa;
+  border-left: 5px solid #007bff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+} */
+
+/* .book-item h3 {
+  margin: 0;
+  color: #007bff;
+}
+
+.book-item p {
+  margin: 5px 0;
+} */
+
+/* Buttons inside Book List */
+/* .book-item button {
+  margin-right: 10px;
+  margin-top: 10px;
+  padding: 8px 14px;
+  font-size: 14px;
+} */
+
+/* .book-item button:nth-child(1) {
+  background-color: #ffc107; /* Edit */
+  /* color: #333; */
+/* } */ 
+
+/* / */
+/* .book-item button:hover {
+  opacity: 0.85;
+} */ 
